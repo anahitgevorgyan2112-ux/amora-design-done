@@ -164,6 +164,136 @@ Olive groves, garden roses and an aisle made for your walk.
 
 ---
 
+## 13 · 5 հարց պլանավորողին (նոր)
+Ֆայլ(եր)՝ post-13-questions.jpg
+
+5 հարց, որ պետք է տալ ձեր միջոցառման պլանավորողին ✨
+Պահպանեք այս պոստը 📌 և ուղարկեք նրան, ով հիմա պլանավորում է իր հարսանիքը։ Իսկ մենք պատրաստ ենք պատասխանել բոլոր 5-ին։
+
+5 questions to ask your planner ✨
+Save this post 📌 and send it to someone planning their big day. We are happy to answer all five.
+
+#WeddingTips #WeddingPlanning #EventPlanner #BrideToBe #AmoraDesign
+
+---
+
+## 14 · Առաջարկի ստուգացուցակ (նոր)
+Ֆայլ(եր)՝ post-14-proposal-checklist.jpg
+
+Նախքան «Կամուսնանա՞ս ինձ հետ» հարցնելը 💍
+Ստուգացուցակ նրանց համար, ովքեր պատրաստվում են առաջարկ անել։ Իսկ եթե ուզում եք, որ ամեն ինչ մենք կազմակերպենք, գրեք մեզ direct-ով։
+
+Before you ask 💍
+A checklist for anyone planning to propose. Or let us handle all of it: DM us.
+
+#ProposalIdeas #ProposalPlanning #MarryMe #LAProposal #AmoraDesign
+
+---
+
+## 15 · Ձմեռային գունապնակ (նոր)
+Ֆայլ(եր)՝ post-15-winter-palette.jpg
+
+Ձմեռային գունապնակ, որը մենք սիրում ենք ❄️
+Բորդո, փղոսկր, ոսկեգույն և մուգ կանաչ. թավիշ, մոմեր և մուգ վարդեր ջերմ ձմեռային տոնի համար։ Ո՞ր գույնն եք ընտրում։
+
+A winter palette we love ❄️
+Burgundy, ivory, gold and forest green for a celebration that feels warm in winter. Which colour is yours?
+
+#WinterWedding #WeddingPalette #ColorInspiration #EventDesign #AmoraDesign
+
+---
+
+## 16 · Կնունքի նախապատրաստում (նոր)
+Ֆայլ(եր)՝ post-16-baptism.jpg
+
+Ինչ պատրաստել կնունքի համար 🤍
+Փոքր ստուգացուցակ ծնողների համար։ Պահպանեք 📌, իսկ ձևավորումը թողեք մեզ։
+
+Baptism: what to prepare 🤍
+A little checklist for parents. Save it 📌 and leave the styling to us.
+
+#Baptism #Knunk #ArmenianBaptism #Christening #AmoraDesign
+
+---
+
+## 17 · Ատամհատիկի ավանդույթը (նոր)
+Ֆայլ(եր)՝ post-17-atamhatik.jpg
+
+Ատամհատիկ՝ մեր սիրելի ավանդույթը 🦷✨
+Ընտանիքը հավաքվում է, փոքրիկի գլխին հատիկ են ցանում, իսկ հետո գալիս է ամենահետաքրքիր պահը. ի՞նչ կընտրի փոքրիկը՝ գիրք, մկրատ, փող, թե՞ վրձին։ Գրեք մեկնաբանություններում, թե ձեր երեխան ինչ է ընտրել 👇
+
+Atamhatik, the Armenian first tooth celebration 🦷✨
+What did your little one choose? Tell us in the comments 👇
+
+#Atamhatik #ArmenianTradition #FirstTooth #ArmenianFamily #AmoraDesign
+
+---
+
+## 18 · Հարսանիքի տարին (նոր)
+Ֆայլ(եր)՝ post-18-timeline.jpg
+
+Ձեր տարին մինչև «այո»-ն 💍
+Հարսանիքի պլանավորման պարզ ժամանակացույց՝ 12 ամսից մինչև մեծ օրը։ Պահպանեք 📌 և կիսվեք ձեր զույգի հետ։
+
+Your year before "I do" 💍
+A simple wedding planning timeline, from 12 months out to the big day. Save it 📌 and share it with your partner.
+
+#WeddingTimeline #WeddingChecklist #Engaged #BrideToBe #AmoraDesign
+
+---
+
+## 19 · Baby shower թեմաներ (նոր)
+Ֆայլ(եր)՝ post-19-baby-shower.jpg
+
+Baby shower-ի 3 թեմա, որոնք մենք սիրում ենք 🎈
+Նուրբ կանաչ, վարդագույն ու ոսկեգույն, թե՞ փափուկ արջուկներ։ Գրեք 1, 2 կամ 3 👇
+
+3 baby shower themes we adore 🎈
+Sage & cream, blush & gold, or little bear? Comment 1, 2 or 3 👇
+
+#BabyShower #BabyShowerIdeas #BabyShowerDecor #MomToBe #AmoraDesign
+
+---
+
+## 20 · Մոմեր, թե՞ լույսեր (նոր)
+Ֆայլ(եր)՝ post-20-this-or-that.jpg
+
+Սա՞, թե՞ սա 🕯️✨
+Մոմեր, թե՞ լույսերի շղթաներ. ի՞նչ եք ընտրում ձեր տոնի համար։ Գրեք մեկնաբանություններում 👇
+
+This or that? 🕯️✨
+Candles or fairy lights for your celebration? Tell us in the comments 👇
+
+#ThisOrThat #WeddingDecor #EventDecor #Candlelight #AmoraDesign
+
+---
+
+## 21 · Շնորհավոր Սուրբ Ծնունդ (նոր)
+Ֆայլ(եր)՝ post-21-christmas.jpg
+
+Շնորհավոր տոներ 🎄✨
+Amora Design-ի ամբողջ թիմը մաղթում է ձեզ ջերմ սեղաններ, մոմերի լույս և սիրելիների ներկայություն։
+
+Merry Christmas from all of us at Amora Design 🎄✨
+Wishing you warm tables, candlelight and the people you love close by.
+
+#MerryChristmas #HappyHolidays #AmoraDesign
+
+---
+
+## 22 · Շնորհավոր Նոր տարի (նոր)
+Ֆայլ(եր)՝ post-22-new-year.jpg
+
+Շնորհավոր Նոր տարի 🥂✨
+Շնորհակալ ենք, որ թույլ տվեցիք լինել ձեր պատմությունների մի մասը։ Անհամբեր սպասում ենք նոր տոներին ձեզ հետ։
+
+Happy New Year 🥂✨
+Thank you for letting us be part of your stories. We can't wait to celebrate with you this year.
+
+#HappyNewYear #Shnorhavor #NewYear2027 #AmoraDesign
+
+---
+
 ## Stories
 - **story-01-intro.jpg** · S1 · Ներածություն: Ավելացրեք Link sticker կայքի հղումով։
 - **story-02-proposals.jpg** · S2 · Առաջարկ: Ավելացրեք DM sticker։

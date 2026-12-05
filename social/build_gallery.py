@@ -34,6 +34,26 @@ POSTS = {
   'Սեղաններ, որոնք մենք սիրում ենք 🌸\nԹերթեք → և գրեք մեկնաբանություններում՝ ո՞րն է ձեր սեղանը՝ 1, 2, 3 թե 4։\n\nTables we love 🌸\nSwipe → and tell us in the comments: which table is yours, 1, 2, 3 or 4?\n\n#Tablescape #TableDecor #WeddingReception #EventDecor #AmoraDesign'),
  'post-12-ceremonies': ('12 · Այգու արարողություններ (նոր)', ['post-12-ceremonies'],
   '«Այո» ասեք ծառերի տակ 🌿\nՁիթենու պուրակներ, այգու վարդեր և ձեր քայլերի համար ստեղծված ճանապարհ։\n\nSay "I do" under the trees 🌿\nOlive groves, garden roses and an aisle made for your walk.\n\n#GardenWedding #WeddingCeremony #WeddingArch #LAWedding #AmoraDesign'),
+ 'post-13-questions': ('13 · 5 հարց պլանավորողին (նոր)', ['post-13-questions'],
+  '5 հարց, որ պետք է տալ ձեր միջոցառման պլանավորողին ✨\nՊահպանեք այս պոստը 📌 և ուղարկեք նրան, ով հիմա պլանավորում է իր հարսանիքը։ Իսկ մենք պատրաստ ենք պատասխանել բոլոր 5-ին։\n\n5 questions to ask your planner ✨\nSave this post 📌 and send it to someone planning their big day. We are happy to answer all five.\n\n#WeddingTips #WeddingPlanning #EventPlanner #BrideToBe #AmoraDesign'),
+ 'post-14-proposal-checklist': ('14 · Առաջարկի ստուգացուցակ (նոր)', ['post-14-proposal-checklist'],
+  'Նախքան «Կամուսնանա՞ս ինձ հետ» հարցնելը 💍\nՍտուգացուցակ նրանց համար, ովքեր պատրաստվում են առաջարկ անել։ Իսկ եթե ուզում եք, որ ամեն ինչ մենք կազմակերպենք, գրեք մեզ direct-ով։\n\nBefore you ask 💍\nA checklist for anyone planning to propose. Or let us handle all of it: DM us.\n\n#ProposalIdeas #ProposalPlanning #MarryMe #LAProposal #AmoraDesign'),
+ 'post-15-winter-palette': ('15 · Ձմեռային գունապնակ (նոր)', ['post-15-winter-palette'],
+  'Ձմեռային գունապնակ, որը մենք սիրում ենք ❄️\nԲորդո, փղոսկր, ոսկեգույն և մուգ կանաչ. թավիշ, մոմեր և մուգ վարդեր ջերմ ձմեռային տոնի համար։ Ո՞ր գույնն եք ընտրում։\n\nA winter palette we love ❄️\nBurgundy, ivory, gold and forest green for a celebration that feels warm in winter. Which colour is yours?\n\n#WinterWedding #WeddingPalette #ColorInspiration #EventDesign #AmoraDesign'),
+ 'post-16-baptism': ('16 · Կնունքի նախապատրաստում (նոր)', ['post-16-baptism'],
+  'Ինչ պատրաստել կնունքի համար 🤍\nՓոքր ստուգացուցակ ծնողների համար։ Պահպանեք 📌, իսկ ձևավորումը թողեք մեզ։\n\nBaptism: what to prepare 🤍\nA little checklist for parents. Save it 📌 and leave the styling to us.\n\n#Baptism #Knunk #ArmenianBaptism #Christening #AmoraDesign'),
+ 'post-17-atamhatik': ('17 · Ատամհատիկի ավանդույթը (նոր)', ['post-17-atamhatik'],
+  'Ատամհատիկ՝ մեր սիրելի ավանդույթը 🦷✨\nԸնտանիքը հավաքվում է, փոքրիկի գլխին հատիկ են ցանում, իսկ հետո գալիս է ամենահետաքրքիր պահը. ի՞նչ կընտրի փոքրիկը՝ գիրք, մկրատ, փող, թե՞ վրձին։ Գրեք մեկնաբանություններում, թե ձեր երեխան ինչ է ընտրել 👇\n\nAtamhatik, the Armenian first tooth celebration 🦷✨\nWhat did your little one choose? Tell us in the comments 👇\n\n#Atamhatik #ArmenianTradition #FirstTooth #ArmenianFamily #AmoraDesign'),
+ 'post-18-timeline': ('18 · Հարսանիքի տարին (նոր)', ['post-18-timeline'],
+  'Ձեր տարին մինչև «այո»-ն 💍\nՀարսանիքի պլանավորման պարզ ժամանակացույց՝ 12 ամսից մինչև մեծ օրը։ Պահպանեք 📌 և կիսվեք ձեր զույգի հետ։\n\nYour year before "I do" 💍\nA simple wedding planning timeline, from 12 months out to the big day. Save it 📌 and share it with your partner.\n\n#WeddingTimeline #WeddingChecklist #Engaged #BrideToBe #AmoraDesign'),
+ 'post-19-baby-shower': ('19 · Baby shower թեմաներ (նոր)', ['post-19-baby-shower'],
+  'Baby shower-ի 3 թեմա, որոնք մենք սիրում ենք 🎈\nՆուրբ կանաչ, վարդագույն ու ոսկեգույն, թե՞ փափուկ արջուկներ։ Գրեք 1, 2 կամ 3 👇\n\n3 baby shower themes we adore 🎈\nSage & cream, blush & gold, or little bear? Comment 1, 2 or 3 👇\n\n#BabyShower #BabyShowerIdeas #BabyShowerDecor #MomToBe #AmoraDesign'),
+ 'post-20-this-or-that': ('20 · Մոմեր, թե՞ լույսեր (նոր)', ['post-20-this-or-that'],
+  'Սա՞, թե՞ սա 🕯️✨\nՄոմեր, թե՞ լույսերի շղթաներ. ի՞նչ եք ընտրում ձեր տոնի համար։ Գրեք մեկնաբանություններում 👇\n\nThis or that? 🕯️✨\nCandles or fairy lights for your celebration? Tell us in the comments 👇\n\n#ThisOrThat #WeddingDecor #EventDecor #Candlelight #AmoraDesign'),
+ 'post-21-christmas': ('21 · Շնորհավոր Սուրբ Ծնունդ (նոր)', ['post-21-christmas'],
+  'Շնորհավոր տոներ 🎄✨\nAmora Design-ի ամբողջ թիմը մաղթում է ձեզ ջերմ սեղաններ, մոմերի լույս և սիրելիների ներկայություն։\n\nMerry Christmas from all of us at Amora Design 🎄✨\nWishing you warm tables, candlelight and the people you love close by.\n\n#MerryChristmas #HappyHolidays #AmoraDesign'),
+ 'post-22-new-year': ('22 · Շնորհավոր Նոր տարի (նոր)', ['post-22-new-year'],
+  'Շնորհավոր Նոր տարի 🥂✨\nՇնորհակալ ենք, որ թույլ տվեցիք լինել ձեր պատմությունների մի մասը։ Անհամբեր սպասում ենք նոր տոներին ձեզ հետ։\n\nHappy New Year 🥂✨\nThank you for letting us be part of your stories. We can\'t wait to celebrate with you this year.\n\n#HappyNewYear #Shnorhavor #NewYear2027 #AmoraDesign'),
 }
 STORIES = {
  'story-01-intro': ('S1 · Ներածություն', 'Ավելացրեք Link sticker կայքի հղումով։'),
@@ -54,7 +74,24 @@ SCHEDULE = [
  ('Չորեքշաբթի', 'Դեկտ. 9', [('12:00', 'post', 'post-09-baptism', ''), ('12:15', 'story', 'story-07-family', ''), ('19:00', 'note', '', 'Story-ներում պատասխանեք երեքշաբթի օրվա հարցերին (2–3 պատասխան)')]),
  ('Հինգշաբթի', 'Դեկտ. 10', [('19:00', 'post', 'post-06-contact', ''), ('19:15', 'story', 'story-03-contact', ''), ('20:00', 'note', '', 'Story. ցույց տվեք երկուշաբթի օրվա poll-ի արդյունքը')]),
 ]
-RESERVE = ['post-02-proposals', 'post-03-services', 'post-04-details', 'post-05-process', 'post-10-first-tooth', 'post-12-ceremonies']
+SCHEDULE2 = [
+ ('Ուրբաթ', 'Դեկտ. 11', [('12:00', 'post', 'post-13-questions', ''), ('12:15', 'share', 'post-13-questions', 'Կիսվեք պոստով story-ում')]),
+ ('Շաբաթ', 'Դեկտ. 12', [('11:00', 'post', 'post-02-proposals', ''), ('11:15', 'share', 'post-02-proposals', 'Կիսվեք պոստով story-ում')]),
+ ('Կիրակի', 'Դեկտ. 13', [('18:00', 'post', 'post-14-proposal-checklist', ''), ('18:15', 'share', 'post-14-proposal-checklist', 'Կիսվեք պոստով story-ում')]),
+ ('Երկուշաբթի', 'Դեկտ. 14', [('12:00', 'post', 'post-03-services', ''), ('12:15', 'share', 'post-03-services', 'Կիսվեք պոստով story-ում')]),
+ ('Երեքշաբթի', 'Դեկտ. 15', [('19:00', 'post', 'post-15-winter-palette', ''), ('19:15', 'share', 'post-15-winter-palette', 'Կիսվեք պոստով story-ում')]),
+ ('Չորեքշաբթի', 'Դեկտ. 16', [('12:00', 'post', 'post-12-ceremonies', ''), ('12:15', 'share', 'post-12-ceremonies', 'Կիսվեք պոստով story-ում')]),
+ ('Հինգշաբթի', 'Դեկտ. 17', [('12:00', 'post', 'post-18-timeline', ''), ('12:15', 'share', 'post-18-timeline', 'Կիսվեք պոստով story-ում')]),
+ ('Ուրբաթ', 'Դեկտ. 18', [('12:00', 'post', 'post-10-first-tooth', ''), ('12:15', 'share', 'post-10-first-tooth', 'Կիսվեք պոստով story-ում')]),
+ ('Շաբաթ', 'Դեկտ. 19', [('11:00', 'post', 'post-17-atamhatik', ''), ('11:15', 'share', 'post-17-atamhatik', 'Կիսվեք պոստով story-ում')]),
+ ('Կիրակի', 'Դեկտ. 20', [('18:00', 'post', 'post-20-this-or-that', ''), ('18:15', 'share', 'post-20-this-or-that', 'Կիսվեք պոստով story-ում')]),
+ ('Երկուշաբթի', 'Դեկտ. 21', [('12:00', 'post', 'post-04-details', ''), ('12:15', 'share', 'post-04-details', 'Կիսվեք պոստով story-ում')]),
+ ('Երեքշաբթի', 'Դեկտ. 22', [('12:00', 'post', 'post-16-baptism', ''), ('12:15', 'share', 'post-16-baptism', 'Կիսվեք պոստով story-ում')]),
+ ('Չորեքշաբթի', 'Դեկտ. 23', [('12:00', 'post', 'post-19-baby-shower', ''), ('12:15', 'share', 'post-19-baby-shower', 'Կիսվեք պոստով story-ում')]),
+ ('Հինգշաբթի', 'Դեկտ. 24', [('10:00', 'post', 'post-21-christmas', ''), ('10:15', 'share', 'post-21-christmas', 'Կիսվեք պոստով story-ում')]),
+ ('Շաբաթ', 'Դեկտ. 26', [('11:00', 'post', 'post-05-process', ''), ('11:15', 'share', 'post-05-process', 'Կիսվեք պոստով story-ում')]),
+ ('Հինգշաբթի', 'Դեկտ. 31', [('12:00', 'post', 'post-22-new-year', ''), ('12:15', 'share', 'post-22-new-year', 'Կիսվեք պոստով story-ում')]),
+]
 
 e = html.escape
 def thumb(ref):
@@ -64,18 +101,21 @@ def label(ref):
     return POSTS[ref][0] if ref in POSTS else STORIES[ref][0]
 
 KIND = {'post': 'Պոստ', 'story': 'Story', 'share': 'Story', 'note': 'Story'}
-days = ''
-for day, date, items in SCHEDULE:
+def render(sched):
+  days = ''
+  for day, date, items in sched:
     rows = ''
     for t, k, ref, note in items:
         th = thumb(ref) if ref else '<span class="ph"></span>'
         what = e(label(ref)) if ref and k != 'share' else ''
-        if k == 'share': what = e(note) + ' · ' + e(label(ref))
+        if k == 'share': what = e(note)
         elif note: what = (what + ' · ' if what else '') + e(note)
         rows += f'<li>{th}<span class="tm">{t}</span><span><b class="k k-{k}">{KIND[k]}</b> {what}</span></li>'
     days += f'<article class="day"><h3>{day}<small>{date}</small></h3><ul>{rows}</ul></article>'
+  return days
+days = render(SCHEDULE)
+days2 = render(SCHEDULE2)
 
-reserve = ''.join(f'<li>{thumb(r)}<span>{e(POSTS[r][0])}</span></li>' for r in RESERVE)
 
 cards = ''
 for ref, (t, files, cap) in POSTS.items():
@@ -126,17 +166,17 @@ button{{margin-top:auto;min-height:44px;border-radius:999px;border:1px solid var
 button:focus-visible,a:focus-visible{{outline:2px solid var(--gold);outline-offset:3px}}
 </style></head><body><main class="band">
 <h1>Amora Design · <i style="font-weight:400">դեկտեմբերի պլան</i></h1>
-<p class="lead">Ժամանակացույց դեկտեմբերի 5-ից 10-ը, ժամերը՝ Լոս Անջելեսի ժամով։ Օրական 1 պոստ և 2–3 story։ Պոստերը դրեք Instagram-ում, և դրանք ավտոմատ կհայտնվեն նաև Facebook-ում (կամ ընտրեք երկուսն էլ Meta Business Suite-ում)։ Նկարը պահելու համար սեղմեք և պահեք նկարի վրա։</p>
-<nav><a href="#plan">Ժամանակացույց</a><a href="#posts">Պոստեր և տեքստեր</a><a href="#stories">Stories</a></nav>
-<h2 id="plan">Ժամանակացույց</h2>
+<p class="lead">Ժամանակացույց դեկտեմբերի 5-ից 31-ը, ժամերը՝ Լոս Անջելեսի ժամով։ Առաջին շաբաթը՝ օրական 1 պոստ և 2–3 story։ Պոստերը դրեք Instagram-ում, և դրանք ավտոմատ կհայտնվեն նաև Facebook-ում (կամ ընտրեք երկուսն էլ Meta Business Suite-ում)։ Նկարը պահելու համար սեղմեք և պահեք նկարի վրա։</p>
+<nav><a href="#plan">Դեկտ. 5–10</a><a href="#plan2">Դեկտ. 11–31</a><a href="#posts">Պոստեր և տեքստեր</a><a href="#stories">Stories</a></nav>
+<h2 id="plan">Դեկտեմբերի 5–10</h2>
 <div class="wk">{days}</div>
 <div class="tips"><b>Խորհուրդներ</b><ul>
 <li>Պոստը դնելուց հետո առաջին 1 ժամում պատասխանեք բոլոր մեկնաբանություններին և DM-ներին։</li>
 <li>«Կիսվեք պոստով story-ում». պոստի տակ սեղմեք ✈️, հետո «Add to story»։</li>
 <li>Մեկ շաբաթ անց նայեք Instagram Insights-ը և ժամերը հարմարեցրեք, թե երբ է ձեր լսարանն ավելի ակտիվ։</li></ul></div>
-<h2>Պահուստ (դեկտեմբերի 11-ից հետո)</h2>
-<p class="lead" style="margin:-6px 0 16px">Այս պատրաստի պոստերը դրեք հաջորդ շաբաթ՝ օրական մեկը։</p>
-<ul class="res">{reserve}</ul>
+<h2 id="plan2">Դեկտեմբերի 11–31</h2>
+<p class="lead" style="margin:-6px 0 16px">16 պոստ, ամեն պոստից 15 րոպե հետո կիսվեք դրանով story-ում։ Դեկտեմբերի 25-ին և 27–30-ին պոստ չկա. տոներ են, կարող եք դնել միայն story-ներ (կադրեր աշխատանքից, շնորհավորանքներ)։</p>
+<div class="wk">{days2}</div>
 <h2 id="posts">Պոստեր և տեքստեր</h2><div class="g">{cards}</div>
 <h2 id="stories">Stories</h2><div class="g">{scards}</div>
 </main>

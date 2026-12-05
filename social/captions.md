@@ -1,7 +1,5 @@
 # Amora Design: caption-ներ
 
-Ժամանակացույցը և բոլոր նկարները՝ gallery/index.html-ում։
-
 ---
 
 ## 1 · Ծանոթություն
@@ -294,6 +292,176 @@ Thank you for letting us be part of your stories. We can't wait to celebrate wit
 
 ---
 
+## 23 · Առաջին տարեդարձ 🧸
+Ֆայլ(եր)՝ post-23-first-birthday.jpg
+
+Առաջին տարեդարձ՝ նուրբ կանաչ, կրեմ և արջուկներ 🧸
+Փափուկ փուչիկներ, երիցուկներ և փոքրիկ արջուկ առաջին մոմի համար։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+First birthday in sage, cream & teddy bears 🧸
+Soft balloons, daisies and a little bear for the very first candle.
+
+💡 An idea we can create for you. DM us.
+
+#FirstBirthday #TeddyBearParty #KidsParty #BalloonArch #AmoraDesign
+
+---
+
+## 24 · Ընթրիք այգում
+Ֆայլ(եր)՝ post-24-garden-table.jpg
+
+Վարդագույն սեղաններ ծառերի տակ 🌸
+Վարդագույն սփռոցներ, վայրի վարդեր և մոմեր երկար ամառային երեկոյի համար։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Blush tables under the trees 🌸
+Pink linen, wild roses and candlelight for a long summer evening.
+
+💡 An idea we can create for you. DM us.
+
+#GardenParty #Tablescape #OutdoorDinner #AmoraDesign
+
+---
+
+## 25 · Ժամանակակից արարողություն
+Ֆայլ(եր)՝ post-25-modern-ceremony.jpg
+
+Նուրբ, ժամանակակից և ռոմանտիկ 🤍
+Ծածկոցներով պատեր, կախովի ծաղիկներ և սպիտակ ճանապարհ։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Soft, modern & romantic 🤍
+Draped walls, floating florals and an aisle in white.
+
+💡 An idea we can create for you. DM us.
+
+#WeddingCeremony #ModernWedding #WeddingDecor #AmoraDesign
+
+---
+
+## 26 · Կնունք, «Our little angel»
+Ֆայլ(եր)՝ post-26-baptism.jpg
+
+Մեր փոքրիկ հրեշտակը 👼
+Փղոսկր, ոսկեգույն և մոմերի լույս օրհնված օրվա համար։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Our little angel 👼
+Ivory, gold and candlelight for a blessed day.
+
+💡 An idea we can create for you. DM us.
+
+#Baptism #Knunk #Christening #AmoraDesign
+
+---
+
+## 27 · Oh baby in blue
+Ֆայլ(եր)՝ post-27-oh-baby.jpg
+
+Oh baby՝ կապույտով 💙
+Ամպիկ-փուչիկներ, կապույտ վարդեր և սեղան լողավազանի մոտ։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Oh baby, in blue 💙
+Cloud balloons, blue roses and a table by the pool.
+
+💡 An idea we can create for you. DM us.
+
+#BabyShower #ItsABoy #BabyShowerDecor #AmoraDesign
+
+---
+
+## 28 · Կարմիր ընթրիք
+Ֆայլ(եր)՝ post-28-red-dinner.jpg
+
+Կարմիր վարդեր և մոմեր ❤️
+Ընթրիք երկուսի կամ քսանի համար. կատարյալ է տարեդարձի կամ Վալենտինի օրվա համար։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Red roses & candlelight ❤️
+A dinner for two, or for twenty. Perfect for your anniversary or Valentine’s Day.
+
+💡 An idea we can create for you. DM us.
+
+#ValentinesDinner #RomanticDinner #PrivateDinner #AmoraDesign
+
+---
+
+## 29 · Առաջարկ այգում
+Ֆայլ(եր)՝ post-29-marry-me-garden.jpg
+
+Կամուսնանա՞ս ինձ հետ 💍
+Լույսերի շղթաներ, սպիտակ վարդեր և մոմերի ճանապարհ։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Will you marry me? 💍
+Twinkle lights, white roses and a path of candles.
+
+💡 An idea we can create for you. DM us.
+
+#ProposalIdeas #MarryMe #GardenProposal #AmoraDesign
+
+---
+
+## 30 · Մանկական տոներ, carousel
+Ֆայլ(եր)՝ post-30-birthday-1.jpg, post-30-birthday-2.jpg, post-30-birthday-3.jpg, post-30-birthday-4.jpg
+
+Մանկական տարեդարձի գաղափարներ 🎀
+Թերթեք → և գրեք, թե որ թիվն է ձեր սիրելին՝ 1, 2, 3 թե 4։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Birthday ideas 🎀
+Swipe → and tell us your favourite: 1, 2, 3 or 4?
+
+💡 An idea we can create for you. DM us.
+
+#KidsBirthday #BirthdayDecor #BalloonArch #PartyIdeas #AmoraDesign
+
+---
+
+## 31 · Վարդագույն, թե՞ կապույտ
+Ֆայլ(եր)՝ post-31-pink-or-blue.jpg
+
+Վարդագույն, թե՞ կապույտ 🎈
+Արջուկներ, փուչիկներ և նուրբ ծաղիկներ։ Ո՞րն եք ընտրում։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+Pink or blue? 🎈
+Teddy bears, balloons and soft florals. Which one is yours?
+
+💡 An idea we can create for you. DM us.
+
+#GenderReveal #BabyShower #TeddyBear #AmoraDesign
+
+---
+
+## 32 · Սպիտակ ճանապարհ
+Ֆայլ(եր)՝ post-32-white-aisle.jpg
+
+Սպիտակ ճանապարհ դեպի «այո» 🤍
+Հազարավոր սպիտակ վարդեր, լճի տեսարան և անմոռանալի քայլեր։
+
+💡 Գաղափար, որը կարող ենք ստեղծել ձեզ համար։ Գրեք մեզ direct-ով։
+
+An aisle in white 🤍
+A thousand white roses, a lake view and a walk to remember.
+
+💡 An idea we can create for you. DM us.
+
+#WeddingAisle #WhiteWedding #LakeWedding #AmoraDesign
+
+---
+
 ## Stories
 - **story-01-intro.jpg** · S1 · Ներածություն: Ավելացրեք Link sticker կայքի հղումով։
 - **story-02-proposals.jpg** · S2 · Առաջարկ: Ավելացրեք DM sticker։
@@ -303,3 +471,11 @@ Thank you for letting us be part of your stories. We can't wait to celebrate wit
 - **story-06-marry-me.jpg** · S6 · December is for yes (նոր): Ավելացրեք DM sticker կամ Question sticker։
 - **story-07-family.jpg** · S7 · Կնունք և ատամհատիկ (նոր): Ավելացրեք Link sticker կայքի հղումով։
 - **story-08-ask-us.jpg** · S8 · Հարցրեք մեզ (նոր): Ներքևի դատարկ տեղում դրեք Questions sticker («Ask us anything»)։
+- **story-09-dream-blue.jpg** · S9 · Dream in blue: Ավելացրեք DM sticker։
+- **story-10-candles.jpg** · S10 · Մոմերի լույսով առաջարկ: Ավելացրեք DM sticker։
+- **story-11-beach.jpg** · S11 · Առաջարկ լողափին: Ավելացրեք Question sticker. «Որտե՞ղ կանեիք առաջարկ»։
+- **story-12-evening-glow.jpg** · S12 · Երեկոյան ընթրիք: Ավելացրեք Link sticker կայքի հղումով։
+- **story-13-pastel.jpg** · S13 · Պաստելային տարեդարձ: Ավելացրեք Emoji slider 🎀։
+- **story-14-red.jpg** · S14 · Կարմիր ընթրիք: Ավելացրեք DM sticker։
+- **story-15-garden.jpg** · S15 · Ընթրիք այգում: Ավելացրեք Poll. «Այգի՞, թե՞ սրահ»։
+- **story-16-first-birthday.jpg** · S16 · Առաջին տարեդարձ: Ավելացրեք Link sticker կայքի հղումով։

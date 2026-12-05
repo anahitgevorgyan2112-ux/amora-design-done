@@ -1,84 +1,136 @@
 <!DOCTYPE html><html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Amora Design posts</title>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,400&family=Noto+Sans+Armenian:wght@300;500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,400&family=Noto+Sans+Armenian:wght@300;500&family=Noto+Serif+Armenian:wght@500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
 <style>
-/* VOICE tender, elegant brand gallery
- IDEA a printed proof sheet of the posts
- PICTURE the posts themselves, large
+/* VOICE tender, elegant brand content plan
+ IDEA a printed proof sheet and week planner for the studio
+ PICTURE the week as six day cards with post thumbnails, then the posts large
  COLOUR blush #f2dfdb ground, card #fbf2f0, gold #b8955e; night #2b1f22
- TYPE Bodoni Moda + Montserrat / Noto Sans Armenian
- LAYOUT grid of cards, one column on phones */
-:root{color-scheme:light dark;--bg:light-dark(#f2dfdb,#2b1f22);--card:light-dark(#fbf2f0,#3a2a2e);--ink:light-dark(#33252a,#f6e9e6);--soft:light-dark(#6c585b,#cdb8b4);--gold:#b8955e}
+ TYPE Bodoni Moda / Noto Serif Armenian + Montserrat / Noto Sans Armenian
+ LAYOUT schedule grid first, then posts, stories; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f2dfdb,#2b1f22);--card:light-dark(#fbf2f0,#3a2a2e);--ink:light-dark(#33252a,#f6e9e6);--soft:light-dark(#6c585b,#cdb8b4);--gold:#b8955e;--gi:light-dark(#8a6a3a,#d8bd88);--line:light-dark(#dfc4bb,#55403f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Noto Sans Armenian",sans-serif;font-weight:300}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Noto Sans Armenian",sans-serif;font-weight:300;overflow-x:clip}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
 .band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
-h1,h2,h3{font-family:"Bodoni Moda","Noto Sans Armenian",serif;font-weight:500;margin:0;line-height:1.1}
-h1{font-size:clamp(32px,5vw,48px)}h2{font-size:32px;margin:40px 0 18px}h3{font-size:21px;margin-bottom:8px}
-.lead{color:var(--soft);max-width:62ch;margin:12px 0 0}
+h1,h2,h3{font-family:"Bodoni Moda","Noto Serif Armenian",serif;font-weight:500;margin:0;line-height:1.1}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:32px;margin:48px 0 18px}h3{font-size:21px;margin-bottom:8px}
+.lead{color:var(--soft);max-width:68ch;margin:12px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}nav a{color:var(--gi);font-weight:500}
+.wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:20px}
+.day{background:var(--card);border-radius:8px;padding:20px}
+.day h3{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+.day small{font:500 15px Montserrat,"Noto Sans Armenian",sans-serif;color:var(--gi)}
+.day ul,.res{list-style:none;margin:0;padding:0}
+.day li{display:grid;grid-template-columns:52px 54px 1fr;gap:12px;align-items:center;padding:8px 0;font-size:14px;line-height:1.4}
+.day li+li{border-top:1px dashed var(--line)}
+.day img,.ph{width:52px;height:65px;object-fit:cover;border-radius:4px;display:block;background:var(--line)}.day img.st{height:65px;object-position:top}
+.tm{font:500 17px Montserrat;white-space:nowrap;color:var(--gi)}
+.k{display:inline-block;font-weight:500;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--gold);color:#fff;margin-right:4px}.k-story,.k-share,.k-note{background:transparent;color:var(--gi);border:1px solid var(--gold)}
+.res{display:flex;flex-wrap:wrap;gap:14px}.res li{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:8px;padding:8px 14px 8px 8px;font-size:14px}.res img{width:44px;height:55px;object-fit:cover;border-radius:4px}
+.tips{background:var(--card);border-radius:8px;padding:18px 22px;margin-top:20px;color:var(--soft);font-size:15px}.tips ul{margin:6px 0 0;padding-left:20px}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
 .c{background:var(--card);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
 .c img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.c.s img{aspect-ratio:9/16}
-.t{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.car img{flex:0 0 100%;scroll-snap-align:start}
+.car::after{content:"";}
+.t{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}.t p{margin:0;color:var(--soft);font-size:14px}
 pre{font:inherit;font-size:14px;white-space:pre-wrap;color:var(--soft);margin:0;max-height:220px;overflow:auto}
 button{margin-top:auto;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:500 15px Montserrat,"Noto Sans Armenian",sans-serif;cursor:pointer}
-button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </style></head><body><main class="band">
-<h1>Amora Design · <i style="font-weight:400">posts</i></h1>
-<p class="lead">6 պոստ Instagram/Facebook feed-ի համար (1080×1350) և 3 story (1080×1920)։ Նկարը պահելու համար հեռախոսով սեղմեք և պահեք նկարի վրա, համակարգչով՝ աջ սեղմում → «Save image»։</p>
-<h2>Feed պոստեր</h2><div class="g"><article class="c"><img src="post-01-intro.jpg" alt="Ծանոթություն" loading="lazy"><div class="t"><h3>Ծանոթություն</h3><pre>🇦🇲 Ժամանակից վեր տոնակատարություններ՝ գեղեցիկ պլանավորված ✨
+<h1>Amora Design · <i style="font-weight:400">դեկտեմբերի պլան</i></h1>
+<p class="lead">Ժամանակացույց դեկտեմբերի 5-ից 10-ը, ժամերը՝ Լոս Անջելեսի ժամով։ Օրական 1 պոստ և 2–3 story։ Պոստերը դրեք Instagram-ում, և դրանք ավտոմատ կհայտնվեն նաև Facebook-ում (կամ ընտրեք երկուսն էլ Meta Business Suite-ում)։ Նկարը պահելու համար սեղմեք և պահեք նկարի վրա։</p>
+<nav><a href="#plan">Ժամանակացույց</a><a href="#posts">Պոստեր և տեքստեր</a><a href="#stories">Stories</a></nav>
+<h2 id="plan">Ժամանակացույց</h2>
+<div class="wk"><article class="day"><h3>Շաբաթ<small>Դեկտ. 5</small></h3><ul><li><a href="#post-01-intro"><img src="post-01-intro.jpg" alt="" class=""></a><span class="tm">11:00</span><span><b class="k k-post">Պոստ</b> 1 · Ծանոթություն</span></li><li><a href="#story-01-intro"><img src="story-01-intro.jpg" alt="" class="st"></a><span class="tm">11:15</span><span><b class="k k-story">Story</b> S1 · Ներածություն</span></li><li><a href="#post-01-intro"><img src="post-01-intro.jpg" alt="" class=""></a><span class="tm">19:00</span><span><b class="k k-share">Story</b> Կիսվեք պոստով story-ում · 1 · Ծանոթություն</span></li></ul></article><article class="day"><h3>Կիրակի<small>Դեկտ. 6</small></h3><ul><li><a href="#post-08-marry-me"><img src="post-08-marry-me.jpg" alt="" class=""></a><span class="tm">18:00</span><span><b class="k k-post">Պոստ</b> 8 · Դեկտեմբերը «այո»-ի ամիսն է (նոր)</span></li><li><a href="#story-06-marry-me"><img src="story-06-marry-me.jpg" alt="" class="st"></a><span class="tm">18:15</span><span><b class="k k-story">Story</b> S6 · December is for yes (նոր)</span></li><li><a href="#story-02-proposals"><img src="story-02-proposals.jpg" alt="" class="st"></a><span class="tm">20:30</span><span><b class="k k-story">Story</b> S2 · Առաջարկ</span></li></ul></article><article class="day"><h3>Երկուշաբթի<small>Դեկտ. 7</small></h3><ul><li><a href="#post-11-carousel"><img src="post-11-carousel-1.jpg" alt="" class=""></a><span class="tm">12:00</span><span><b class="k k-post">Պոստ</b> 11 · Սեղաններ, carousel (նոր) · 4 նկարը միասին մեկ պոստում</span></li><li><a href="#post-11-carousel"><img src="post-11-carousel-1.jpg" alt="" class=""></a><span class="tm">12:15</span><span><b class="k k-share">Story</b> Կիսվեք պոստով story-ում · 11 · Սեղաններ, carousel (նոր)</span></li><li><a href="#story-05-this-or-that"><img src="story-05-this-or-that.jpg" alt="" class="st"></a><span class="tm">19:00</span><span><b class="k k-story">Story</b> S5 · Սա՞, թե՞ սա (նոր) · Poll sticker</span></li></ul></article><article class="day"><h3>Երեքշաբթի<small>Դեկտ. 8</small></h3><ul><li><a href="#story-08-ask-us"><img src="story-08-ask-us.jpg" alt="" class="st"></a><span class="tm">12:00</span><span><b class="k k-story">Story</b> S8 · Հարցրեք մեզ (նոր) · Questions sticker, պատասխանները՝ չորեքշաբթի</span></li><li><a href="#post-07-holiday-dinner"><img src="post-07-holiday-dinner.jpg" alt="" class=""></a><span class="tm">19:00</span><span><b class="k k-post">Պոստ</b> 7 · Տոնական ընթրիքներ (նոր)</span></li><li><a href="#story-04-holiday-dinner"><img src="story-04-holiday-dinner.jpg" alt="" class="st"></a><span class="tm">19:15</span><span><b class="k k-story">Story</b> S4 · Տոնական ընթրիք (նոր)</span></li></ul></article><article class="day"><h3>Չորեքշաբթի<small>Դեկտ. 9</small></h3><ul><li><a href="#post-09-baptism"><img src="post-09-baptism.jpg" alt="" class=""></a><span class="tm">12:00</span><span><b class="k k-post">Պոստ</b> 9 · Կնունք (նոր)</span></li><li><a href="#story-07-family"><img src="story-07-family.jpg" alt="" class="st"></a><span class="tm">12:15</span><span><b class="k k-story">Story</b> S7 · Կնունք և ատամհատիկ (նոր)</span></li><li><span class="ph"></span><span class="tm">19:00</span><span><b class="k k-note">Story</b> Story-ներում պատասխանեք երեքշաբթի օրվա հարցերին (2–3 պատասխան)</span></li></ul></article><article class="day"><h3>Հինգշաբթի<small>Դեկտ. 10</small></h3><ul><li><a href="#post-06-contact"><img src="post-06-contact.jpg" alt="" class=""></a><span class="tm">19:00</span><span><b class="k k-post">Պոստ</b> 6 · Կապ</span></li><li><a href="#story-03-contact"><img src="story-03-contact.jpg" alt="" class="st"></a><span class="tm">19:15</span><span><b class="k k-story">Story</b> S3 · Կապ</span></li><li><span class="ph"></span><span class="tm">20:00</span><span><b class="k k-note">Story</b> Story. ցույց տվեք երկուշաբթի օրվա poll-ի արդյունքը</span></li></ul></article></div>
+<div class="tips"><b>Խորհուրդներ</b><ul>
+<li>Պոստը դնելուց հետո առաջին 1 ժամում պատասխանեք բոլոր մեկնաբանություններին և DM-ներին։</li>
+<li>«Կիսվեք պոստով story-ում». պոստի տակ սեղմեք ✈️, հետո «Add to story»։</li>
+<li>Մեկ շաբաթ անց նայեք Instagram Insights-ը և ժամերը հարմարեցրեք, թե երբ է ձեր լսարանն ավելի ակտիվ։</li></ul></div>
+<h2>Պահուստ (դեկտեմբերի 11-ից հետո)</h2>
+<p class="lead" style="margin:-6px 0 16px">Այս պատրաստի պոստերը դրեք հաջորդ շաբաթ՝ օրական մեկը։</p>
+<ul class="res"><li><a href="#post-02-proposals"><img src="post-02-proposals.jpg" alt="" class=""></a><span>2 · Ամուսնության առաջարկ</span></li><li><a href="#post-03-services"><img src="post-03-services.jpg" alt="" class=""></a><span>3 · Ծառայություններ</span></li><li><a href="#post-04-details"><img src="post-04-details.jpg" alt="" class=""></a><span>4 · Մանրամասներ</span></li><li><a href="#post-05-process"><img src="post-05-process.jpg" alt="" class=""></a><span>5 · Ինչպես ենք աշխատում</span></li><li><a href="#post-10-first-tooth"><img src="post-10-first-tooth.jpg" alt="" class=""></a><span>10 · Ատամհատիկ (նոր)</span></li><li><a href="#post-12-ceremonies"><img src="post-12-ceremonies.jpg" alt="" class=""></a><span>12 · Այգու արարողություններ (նոր)</span></li></ul>
+<h2 id="posts">Պոստեր և տեքստեր</h2><div class="g"><article class="c" id="post-01-intro"><div class=""><img src="post-01-intro.jpg" alt="" loading="lazy"></div><div class="t"><h3>1 · Ծանոթություն</h3><pre>Ժամանակից վեր տոնակատարություններ՝ գեղեցիկ պլանավորված ✨
 Amora Design-ը պլանավորում և ձևավորում է հարսանիքներ, ամուսնության առաջարկներ, կնունքներ և ընտանեկան տոներ ամբողջ Լոս Անջելեսում՝ առաջին գաղափարից մինչև վերջին մոմը։
 📍 Գլենդել, Կալիֆորնիա
 
-🇺🇸 Timeless celebrations, beautifully planned ✨
+Timeless celebrations, beautifully planned ✨
 Amora Design plans and styles weddings, proposals, baptisms and family celebrations across Los Angeles, from the first idea to the final candle.
-📍 Glendale, CA
 
-#AmoraDesign #LAWeddingPlanner #GlendaleEvents #WeddingPlanner #EventDesign #ArmenianWedding #LosAngelesWedding</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c"><img src="post-02-proposals.jpg" alt="Ամուսնության առաջարկ" loading="lazy"><div class="t"><h3>Ամուսնության առաջարկ</h3><pre>🇦🇲 Այն պահը, երբ նա ասում է «այո» 💍
-Վարդի թերթիկներ, լապտերներ և մայրամուտի տեսարան։ Մենք ստեղծում ենք միջավայրը, դուք տալիս եք հարցը։
-Գրեք մեզ direct-ով՝ ձեր առաջարկը պլանավորելու համար։
+#AmoraDesign #LAWeddingPlanner #GlendaleEvents #WeddingPlanner #EventDesign #ArmenianWedding</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-02-proposals"><div class=""><img src="post-02-proposals.jpg" alt="" loading="lazy"></div><div class="t"><h3>2 · Ամուսնության առաջարկ</h3><pre>Այն պահը, երբ նա ասում է «այո» 💍
+Վարդի թերթիկներ, լապտերներ և մայրամուտի տեսարան։ Մենք ստեղծում ենք միջավայրը, դուք տալիս եք հարցը։ Գրեք մեզ direct-ով։
 
-🇺🇸 The moment they say yes 💍
-Rose petals, lanterns and a sunset view. We design the setting, you ask the question.
-DM us to plan yours.
+The moment they say yes 💍
+Rose petals, lanterns and a sunset view. We design the setting, you ask the question. DM us to plan yours.
 
-#ProposalIdeas #MarryMe #ProposalSetup #LAProposal #SheSaidYes #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c"><img src="post-03-services.jpg" alt="Ծառայություններ" loading="lazy"><div class="t"><h3>Ծառայություններ</h3><pre>🇦🇲 Մենք պլանավորում և ձևավորում ենք 🌸
+#ProposalIdeas #MarryMe #ProposalSetup #LAProposal #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-03-services"><div class=""><img src="post-03-services.jpg" alt="" loading="lazy"></div><div class="t"><h3>3 · Ծառայություններ</h3><pre>Մենք պլանավորում և ձևավորում ենք 🌸
 Հարսանիքներ · Առաջարկներ · Կնունքներ · Ատամհատիկ · Baby shower · Ծննդյան տոներ · Նշանադրություններ · Մասնավոր ընթրիքներ
-Յուրաքանչյուր տոն ստեղծվում է ձեր պատմության, գույների և հյուրերի շուրջ։
 
-🇺🇸 We plan &amp; style 🌸
+We plan &amp; style 🌸
 Weddings · Proposals · Baptisms · First tooth celebrations · Baby showers · Birthdays · Engagements · Private dinners
-Each celebration is designed around your story, colours and guest list.
 
-#EventPlanner #Baptism #Atamhatik #BabyShower #BirthdayDecor #Tablescape #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c"><img src="post-04-details.jpg" alt="Մանրամասներ" loading="lazy"><div class="t"><h3>Մանրամասներ</h3><pre>🇦🇲 Սերը մանրամասների մեջ է 🤍
+#EventPlanner #Baptism #Atamhatik #BabyShower #Tablescape #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-04-details"><div class=""><img src="post-04-details.jpg" alt="" loading="lazy"></div><div class="t"><h3>4 · Մանրամասներ</h3><pre>Սերը մանրամասների մեջ է 🤍
 Առաջին էսքիզից մինչև վերջին մոմը՝ մեր ստեղծած յուրաքանչյուր տոն արվում է մեկ պատմության համար՝ ձերը։
 
-🇺🇸 Love lives in the details 🤍
+Love lives in the details 🤍
 From the first sketch to the last candle, every celebration we create is made for one story: yours.
 
-#FloralDesign #WeddingFlowers #WeddingDetails #LuxuryWedding #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c"><img src="post-05-process.jpg" alt="Ինչպես ենք աշխատում" loading="lazy"><div class="t"><h3>Ինչպես ենք աշխատում</h3><pre>🇦🇲 Գաղափարից մինչև ձեր օրը՝ 4 քայլով ✨
-01 Խորհրդատվություն. լսում ենք ձեր գաղափարները, ամսաթիվը, վայրը, հյուրերին և բյուջեն
-02 Դիզայն. գույներ, ծաղիկներ և դեկոր, որ ձեր օրը տեսնեք դեռ նախքան այն գա
-03 Պլանավորում. մատակարարներ, վարձույթ, ժամանակացույց և ամեն փոքր մանրուք
-04 Ձեր օրը. մենք տեղադրում և կառավարում ենք ամեն ինչ, իսկ դուք պարզապես տոնում եք
+#FloralDesign #WeddingFlowers #WeddingDetails #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-05-process"><div class=""><img src="post-05-process.jpg" alt="" loading="lazy"></div><div class="t"><h3>5 · Ինչպես ենք աշխատում</h3><pre>Գաղափարից մինչև ձեր օրը՝ 4 քայլով ✨
+01 Խորհրդատվություն · 02 Դիզայն · 03 Պլանավորում · 04 Ձեր օրը՝ մենք կառավարում ենք ամեն ինչ, իսկ դուք պարզապես տոնում եք։
 
-🇺🇸 From idea to your day, in 4 steps ✨
-01 Consultation · 02 Design · 03 Planning · 04 Your day: we set up and manage everything, so you can simply celebrate.
+From idea to your day, in 4 steps ✨
+01 Consultation · 02 Design · 03 Planning · 04 Your day
 
-#WeddingPlanning #EventPlanning #FullServicePlanner #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c"><img src="post-06-contact.jpg" alt="Կապ" loading="lazy"><div class="t"><h3>Կապ</h3><pre>🇦🇲 Եկեք պլանավորենք միասին 🤍
+#WeddingPlanning #EventPlanning #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-06-contact"><div class=""><img src="post-06-contact.jpg" alt="" loading="lazy"></div><div class="t"><h3>6 · Կապ</h3><pre>Եկեք պլանավորենք միասին 🤍
 Պատմեք մեզ ձեր օրվա մասին, և մենք այն կդարձնենք անմոռանալի։
 📞 747-361-2631
 ✉️ info.amoradesign@gmail.com
 📍 450 N Brand Blvd, Unit 600, Glendale, CA 91203
 
-🇺🇸 Let&#x27;s plan together 🤍
+Let&#x27;s plan together 🤍
 Tell us about your day, and we will make it unforgettable.
-📞 747-361-2631 · ✉️ info.amoradesign@gmail.com
-📍 450 N Brand Blvd, Unit 600, Glendale, CA 91203
 
-#GlendaleCA #LAEvents #WeddingPlannerLA #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article></div>
-<h2>Stories</h2><div class="g"><article class="c s"><img src="story-01-intro.jpg" alt="Ներածություն" loading="lazy"><div class="t"><h3>Ներածություն</h3><pre>Ավելացրեք «Link» sticker կայքի հղումով։</pre></div></article><article class="c s"><img src="story-02-proposals.jpg" alt="Առաջարկ" loading="lazy"><div class="t"><h3>Առաջարկ</h3><pre>Ավելացրեք DM կամ հարցման sticker։</pre></div></article><article class="c s"><img src="story-03-contact.jpg" alt="Կապ" loading="lazy"><div class="t"><h3>Կապ</h3><pre>Ավելացրեք զանգի կամ location sticker։</pre></div></article></div>
+#AmoraDesign #GlendaleCA #LAEvents #WeddingPlannerLA</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-07-holiday-dinner"><div class=""><img src="post-07-holiday-dinner.jpg" alt="" loading="lazy"></div><div class="t"><h3>7 · Տոնական ընթրիքներ (նոր)</h3><pre>Տոնական ընթրիքներ՝ մոմերի լույսի ներքո 🕯️
+Թավիշ, ոսկի և հարյուրավոր մոմեր։ Այս տոներին հավաքեք ձեր սիրելիներին գեղեցիկ սեղանի շուրջ։ Մասնավոր ընթրիքի համար գրեք մեզ direct-ով։
+
+Holiday dinners, by candlelight 🕯️
+Velvet, gold and a hundred candles. Gather the people you love this season. DM us to plan your private dinner.
+
+#HolidayDinner #ChristmasTable #PrivateDinner #Tablescape #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-08-marry-me"><div class=""><img src="post-08-marry-me.jpg" alt="" loading="lazy"></div><div class="t"><h3>8 · Դեկտեմբերը «այո»-ի ամիսն է (նոր)</h3><pre>Դեկտեմբերը «այո»-ի ամիսն է 💍
+Կարմիր վարդեր, մոմեր և անմոռանալի տեսարան։ Պատրաստվո՞ւմ եք առաջարկ անել այս տոներին։ Գրեք մեզ, և մենք կստեղծենք կատարյալ պահը։
+
+December is for yes 💍
+Red roses, candles and a view to remember. Planning to propose this holiday season? DM us to plan yours.
+
+#ChristmasProposal #MarryMe #ProposalIdeas #LAProposal #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-09-baptism"><div class=""><img src="post-09-baptism.jpg" alt="" loading="lazy"></div><div class="t"><h3>9 · Կնունք (նոր)</h3><pre>Կնունք՝ սպիտակով և ոսկեգույնով 🤍
+Նուրբ ծաղիկներ, հիշվող տորթ և ամեն մանրուք պատրաստ ձեր փոքրիկի օրվա համար։
+
+Baptism in white &amp; gold 🤍
+Soft florals, a cake to remember and every detail ready for your little one&#x27;s day.
+
+#Baptism #Christening #ArmenianBaptism #Knunk #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-10-first-tooth"><div class=""><img src="post-10-first-tooth.jpg" alt="" loading="lazy"></div><div class="t"><h3>10 · Ատամհատիկ (նոր)</h3><pre>Փոքրիկ ատամ, մեծ տոն 🦷✨
+Ատամհատիկ՝ նուրբ կանաչ սփռոցով, քաղցրավենիքով և ձեր ընտանիքի սիրելի ավանդույթով։
+
+A little tooth, a big celebration 🦷✨
+Sage linen, sweets and the tradition your family loves, styled with care.
+
+#Atamhatik #FirstTooth #ArmenianTradition #KidsParty #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-11-carousel"><div class="car"><img src="post-11-carousel-1.jpg" alt="" loading="lazy"><img src="post-11-carousel-2.jpg" alt="" loading="lazy"><img src="post-11-carousel-3.jpg" alt="" loading="lazy"><img src="post-11-carousel-4.jpg" alt="" loading="lazy"></div><div class="t"><h3>11 · Սեղաններ, carousel (նոր)</h3><pre>Սեղաններ, որոնք մենք սիրում ենք 🌸
+Թերթեք → և գրեք մեկնաբանություններում՝ ո՞րն է ձեր սեղանը՝ 1, 2, 3 թե 4։
+
+Tables we love 🌸
+Swipe → and tell us in the comments: which table is yours, 1, 2, 3 or 4?
+
+#Tablescape #TableDecor #WeddingReception #EventDecor #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article><article class="c" id="post-12-ceremonies"><div class=""><img src="post-12-ceremonies.jpg" alt="" loading="lazy"></div><div class="t"><h3>12 · Այգու արարողություններ (նոր)</h3><pre>«Այո» ասեք ծառերի տակ 🌿
+Ձիթենու պուրակներ, այգու վարդեր և ձեր քայլերի համար ստեղծված ճանապարհ։
+
+Say &quot;I do&quot; under the trees 🌿
+Olive groves, garden roses and an aisle made for your walk.
+
+#GardenWedding #WeddingCeremony #WeddingArch #LAWedding #AmoraDesign</pre><button type="button">Պատճենել տեքստը</button></div></article></div>
+<h2 id="stories">Stories</h2><div class="g"><article class="c s" id="story-01-intro"><img src="story-01-intro.jpg" alt="" loading="lazy"><div class="t"><h3>S1 · Ներածություն</h3><p>Ավելացրեք Link sticker կայքի հղումով։</p></div></article><article class="c s" id="story-02-proposals"><img src="story-02-proposals.jpg" alt="" loading="lazy"><div class="t"><h3>S2 · Առաջարկ</h3><p>Ավելացրեք DM sticker։</p></div></article><article class="c s" id="story-03-contact"><img src="story-03-contact.jpg" alt="" loading="lazy"><div class="t"><h3>S3 · Կապ</h3><p>Ավելացրեք Call կամ Location sticker։</p></div></article><article class="c s" id="story-04-holiday-dinner"><img src="story-04-holiday-dinner.jpg" alt="" loading="lazy"><div class="t"><h3>S4 · Տոնական ընթրիք (նոր)</h3><p>Ավելացրեք DM sticker։</p></div></article><article class="c s" id="story-05-this-or-that"><img src="story-05-this-or-that.jpg" alt="" loading="lazy"><div class="t"><h3>S5 · Սա՞, թե՞ սա (նոր)</h3><p>Նկարների տակի դատարկ տեղում դրեք Poll sticker. «Crystal pink» / «Gold &amp; blush»։</p></div></article><article class="c s" id="story-06-marry-me"><img src="story-06-marry-me.jpg" alt="" loading="lazy"><div class="t"><h3>S6 · December is for yes (նոր)</h3><p>Ավելացրեք DM sticker կամ Question sticker։</p></div></article><article class="c s" id="story-07-family"><img src="story-07-family.jpg" alt="" loading="lazy"><div class="t"><h3>S7 · Կնունք և ատամհատիկ (նոր)</h3><p>Ավելացրեք Link sticker կայքի հղումով։</p></div></article><article class="c s" id="story-08-ask-us"><img src="story-08-ask-us.jpg" alt="" loading="lazy"><div class="t"><h3>S8 · Հարցրեք մեզ (նոր)</h3><p>Ներքևի դատարկ տեղում դրեք Questions sticker («Ask us anything»)։</p></div></article></div>
 </main>
 <script>{
-for(const b of document.querySelectorAll('button'))b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Պատճենված է ✓'}catch(e){const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Ընտրված է, պատճենեք'}setTimeout(()=>b.textContent='Պատճենել տեքստը',2500)})
+for(const b of document.querySelectorAll('.c button'))b.addEventListener('click',async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.textContent);b.textContent='Պատճենված է ✓'}catch(e){const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Ընտրված է, պատճենեք'}setTimeout(()=>b.textContent='Պատճենել տեքստը',2500)})
 }</script></body></html>
